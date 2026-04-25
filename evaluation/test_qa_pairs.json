@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is the main topic of the document?",
+    "expected_answer": "Replace this with your expected answer based on your chosen document."
+  },
+  {
+    "question": "Add your domain-specific question here?",
+    "expected_answer": "Add the expected answer here."
+  }
+]
